@@ -1291,3 +1291,12 @@ date,material,source,avg_price,min_price,max_price,spec_count,unit,source_url
 2026-11-28,PA66,rawmex,23325.0,19500.0,29500.0,20,元/吨,https://www.rawmex.cn/trade/s-153/
 2026-11-28,PET,rawmex,8412.5,8400.0,8450.0,20,元/吨,https://www.rawmex.cn/trade/s-143/
 2026-11-28,HDPE,rawmex,12350.0,10700.0,14000.0,10,元/吨,https://www.rawmex.cn/trade/s-158/
+2026-11-29,PP,rawmex,10780.0,8800.0,12700.0,20,元/吨,https://www.rawmex.cn/trade/s-70/
+2026-11-29,ABS,rawmex,13077.5,11300.0,22000.0,20,元/吨,https://www.rawmex.cn/trade/s-129/
+2026-11-29,PC,rawmex,19044.74,12000.0,50300.0,19,元/吨,https://www.rawmex.cn/trade/s-154/
+2026-11-29,POM,rawmex,16655.0,8900.0,41500.0,20,元/吨,https://www.rawmex.cn/trade/s-257/
+2026-11-29,PA6,rawmex,17333.33,11000.0,21000.0,3,元/吨,https://www.rawmex.cn/trade/s-155/
+2026-11-29,PA66,rawmex,24425.0,19500.0,38500.0,12,元/吨,https://www.rawmex.cn/trade/s-153/
+2026-11-29,PET,rawmex,8720.83,8050.0,9300.0,12,元/吨,https://www.rawmex.cn/trade/s-143/
+2026-11-29,HDPE,rawmex,12558.33,10700.0,14500.0,6,元/吨,https://www.rawmex.cn/trade/s-158/
+2026-11-29,LDPE,rawmex,12733.33,10200.0,13800.0,6,元/吨,https://www.rawmex.cn/trade/s-157/
