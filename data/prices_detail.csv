@@ -21262,3 +21262,321 @@ date,material,source,name,spec,price,unit,region,qty,source_url
 2026-12-20,LDPE,rawmex,LDPE,MG70 核酸试管料,13500.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11932540.html
 2026-12-20,LDPE,rawmex,LDPE,LF5600,13500.0,元/吨,江苏省,10000000吨,https://www.rawmex.cn/sell-11932539.html
 2026-12-20,LDPE,rawmex,LDPE,N210,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11932538.html
+2026-12-21,ABS,cngold,ABS,通用级,12066.67,（元/吨）,,,https://m.cngold.org/price/jg10958071.html
+2026-12-21,HDPE,cngold,HDPE,牌号:5000S;用途级别:拉丝级,9775.0,（元/吨）,,,https://m.cngold.org/price/jg10958066.html
+2026-12-21,LDPE,cngold,LDPE,牌号:2426H;用途级别:薄膜级,10700.0,（元/吨）,,,https://m.cngold.org/price/jg10958065.html
+2026-12-21,PC,cngold,PC,通用级,13360.0,（元/吨）,,,https://m.cngold.org/price/jg10958069.html
+2026-12-21,PE,cngold,PE,薄膜料,9871.67,（元/吨）,,,https://m.cngold.org/price/jg10958024.html
+2026-12-21,PET,cngold,PET,用途级别:水瓶级,8402.0,（元/吨）,,,https://m.cngold.org/price/jg10958067.html
+2026-12-21,POM,cngold,POM,MC90,11400.0,（元/吨）,,,https://m.cngold.org/price/jg10958037.html
+2026-12-21,PP,cngold,PP(纤维),牌号:Z30S;用途级别:纤维级,10612.5,（元/吨）,,,https://m.cngold.org/price/jg10958073.html
+2026-12-21,PP,cngold,PP(拉丝),L5E89,10583.33,（元/吨）,,,https://m.cngold.org/price/jg10958073.html
+2026-12-21,PS,cngold,PS,牌号:525;用途级别:注塑级,10916.67,（元/吨）,,,https://m.cngold.org/price/jg10958072.html
+2026-12-21,PVC,cngold,PVC,SG-5 优等品,5020.0,（元/吨）,,,https://m.cngold.org/price/jg10958074.html
+2026-12-21,PP,rawmex,PP,K8003,11600.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11986985.html
+2026-12-21,PP,rawmex,PP,镇海炼化 T30S,11600.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",27吨,https://www.rawmex.cn/sell-11986495.html
+2026-12-21,PP,rawmex,PP,镇海炼化 T30S,11700.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",27吨,https://www.rawmex.cn/sell-11986494.html
+2026-12-21,PP,rawmex,PP,镇海炼化 T30S,11200.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",27吨,https://www.rawmex.cn/sell-11986493.html
+2026-12-21,PP,rawmex,PP,抚顺石化 L5E89,10700.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  临沂市",66吨,https://www.rawmex.cn/sell-11986492.html
+2026-12-21,PP,rawmex,PP,抚顺石化 L5E89,10600.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  临沂市",66吨,https://www.rawmex.cn/sell-11986491.html
+2026-12-21,PP,rawmex,PP,抚顺石化 L5E89,10450.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  临沂市",99吨,https://www.rawmex.cn/sell-11986490.html
+2026-12-21,PP,rawmex,PP,GM1600E,13500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",150吨,https://www.rawmex.cn/sell-11986442.html
+2026-12-21,PP,rawmex,PP,7823,12800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986441.html
+2026-12-21,PP,rawmex,PP,1600D,12600.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986440.html
+2026-12-21,PP,rawmex,PP,K9017,12000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986439.html
+2026-12-21,PP,rawmex,PP,j1105t,12800.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  苏州市",120吨,https://www.rawmex.cn/sell-11986438.html
+2026-12-21,PP,rawmex,PP,570P,12600.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986437.html
+2026-12-21,PP,rawmex,PP,HJ730L,12600.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986435.html
+2026-12-21,PP,rawmex,PP,ha5034,13000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986434.html
+2026-12-21,PP,rawmex,PP,wfx6,13200.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986432.html
+2026-12-21,PP,rawmex,PP,H5604F,12500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",160吨,https://www.rawmex.cn/sell-11986431.html
+2026-12-21,PP,rawmex,PP,HP500N,11500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986430.html
+2026-12-21,PP,rawmex,PP,513mnk10,12200.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986429.html
+2026-12-21,PP,rawmex,PP,K4912M,12400.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",150吨,https://www.rawmex.cn/sell-11986428.html
+2026-12-21,ABS,rawmex,ABS,HF380U,18600.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986398.html
+2026-12-21,ABS,rawmex,ABS,GP-22,13500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986395.html
+2026-12-21,ABS,rawmex,ABS,D-1000,21000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986382.html
+2026-12-21,ABS,rawmex,ABS,HI-121H,12400.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986378.html
+2026-12-21,ABS,rawmex,ABS,规格：PA-777E,20500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",100吨,https://www.rawmex.cn/sell-11986377.html
+2026-12-21,ABS,rawmex,ABS,AF-312C,19500.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  苏州市",100吨,https://www.rawmex.cn/sell-11986375.html
+2026-12-21,ABS,rawmex,ABS,规格：PA-765A,32000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986327.html
+2026-12-21,ABS,rawmex,ABS,PA-747,14500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986323.html
+2026-12-21,ABS,rawmex,ABS,PA-757K,12600.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986306.html
+2026-12-21,ABS,rawmex,ABS,PA-757,13000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986301.html
+2026-12-21,ABS,rawmex,ABS,吉林石化 0215A,12100.0,元/吨,"广东省
+  				                    				                    				                    				                  >    				                  揭阳市",64吨,https://www.rawmex.cn/sell-11986153.html
+2026-12-21,ABS,rawmex,ABS,吉林石化 0215A,12100.0,元/吨,"广东省
+  				                    				                    				                    				                  >    				                  揭阳市",64吨,https://www.rawmex.cn/sell-11984751.html
+2026-12-21,ABS,rawmex,ABS,吉林石化 0215A,12000.0,元/吨,"广东省
+  				                    				                    				                    				                  >    				                  东莞市",64吨,https://www.rawmex.cn/sell-11984745.html
+2026-12-21,ABS,rawmex,ABS,M347,11300.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984226.html
+2026-12-21,ABS,rawmex,ABS,M347,11300.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984225.html
+2026-12-21,ABS,rawmex,ABS,M347,11300.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984224.html
+2026-12-21,ABS,rawmex,ABS,DG-417,11200.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984223.html
+2026-12-21,ABS,rawmex,ABS,DG-417,11200.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984222.html
+2026-12-21,ABS,rawmex,ABS,DG-417,11200.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984220.html
+2026-12-21,ABS,rawmex,ABS,0215A,11750.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984219.html
+2026-12-21,PC,rawmex,PC,WY-111BR,13800.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11986496.html
+2026-12-21,PC,rawmex,PC,鲁西化工 LXTY1609T-11,13380.0,元/吨,"广东省
+  				                    				                    				                    				                  >    				                  东莞市",80吨,https://www.rawmex.cn/sell-11986482.html
+2026-12-21,PC,rawmex,PC,鲁西化工 LXTY1609T-11,13400.0,元/吨,"广东省
+  				                    				                    				                    				                  >    				                  东莞市",80吨,https://www.rawmex.cn/sell-11986448.html
+2026-12-21,PC,rawmex,PC,SC-1100R,15800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986365.html
+2026-12-21,PC,rawmex,PC,141R-111,15800.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  杭州市",80吨,https://www.rawmex.cn/sell-11986364.html
+2026-12-21,PC,rawmex,PC,1201-10,16500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",80吨,https://www.rawmex.cn/sell-11986363.html
+2026-12-21,PC,rawmex,PC,S2000UR,16000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986362.html
+2026-12-21,PC,rawmex,PC,1220,17000.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  无锡市",80吨,https://www.rawmex.cn/sell-11986361.html
+2026-12-21,PC,rawmex,PC,SC-1100UR,17500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  金华市",80吨,https://www.rawmex.cn/sell-11986360.html
+2026-12-21,PC,rawmex,PC,940,20500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986359.html
+2026-12-21,PC,rawmex,PC,1201-15,17500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  杭州市",80吨,https://www.rawmex.cn/sell-11986358.html
+2026-12-21,PC,rawmex,PC,S2000VR,16000.0,元/吨,"安徽省
+  				                    				                    				                    				                  >    				                  合肥市",60吨,https://www.rawmex.cn/sell-11986357.html
+2026-12-21,PC,rawmex,PC,2407,18500.0,元/吨,"安徽省
+  				                    				                    				                    				                  >    				                  合肥市",80吨,https://www.rawmex.cn/sell-11986356.html
+2026-12-21,PC,rawmex,PC,PC-1100U,17500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986355.html
+2026-12-21,PC,rawmex,PC,PC-1100,17500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  台州市",80吨,https://www.rawmex.cn/sell-11986354.html
+2026-12-21,PC,rawmex,PC,2807,16500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  衢州市",80吨,https://www.rawmex.cn/sell-11986353.html
+2026-12-21,PC,rawmex,PC,2805,15800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986352.html
+2026-12-21,PC,rawmex,PC,PC-110,17500000.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  杭州市",80公斤,https://www.rawmex.cn/sell-11986351.html
+2026-12-21,PC,rawmex,PC,1201-10,16500.0,元/吨,"福建省
+  				                    				                    				                    				                  >    				                  厦门市",80吨,https://www.rawmex.cn/sell-11986350.html
+2026-12-21,PC,rawmex,PC,02-10R,15000.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",80吨,https://www.rawmex.cn/sell-11986348.html
+2026-12-21,POM,rawmex,POM,M90-44,13000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986426.html
+2026-12-21,POM,rawmex,POM,AW-02,26000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",20吨,https://www.rawmex.cn/sell-11986403.html
+2026-12-21,POM,rawmex,POM,F20-03,12900.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986317.html
+2026-12-21,POM,rawmex,POM,GH-25,24800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986316.html
+2026-12-21,POM,rawmex,POM,F30-03,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984176.html
+2026-12-21,POM,rawmex,POM,F30-03,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984175.html
+2026-12-21,POM,rawmex,POM,F20-03,13000.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984174.html
+2026-12-21,POM,rawmex,POM,F20-03,13000.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984173.html
+2026-12-21,POM,rawmex,POM,F30-03,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984172.html
+2026-12-21,POM,rawmex,POM,F20-03,13000.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984169.html
+2026-12-21,POM,rawmex,POM,牌号:4520;,12100.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983765.html
+2026-12-21,POM,rawmex,POM,牌号:4520;,12100.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983764.html
+2026-12-21,POM,rawmex,POM,100P,41000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983763.html
+2026-12-21,POM,rawmex,POM,100P,41000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983762.html
+2026-12-21,POM,rawmex,POM,500P,39400.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983761.html
+2026-12-21,POM,rawmex,POM,500P,39400.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983760.html
+2026-12-21,POM,rawmex,POM,100AF,51000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983759.html
+2026-12-21,POM,rawmex,POM,100AF,51000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983758.html
+2026-12-21,POM,rawmex,POM,500AF,52000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983757.html
+2026-12-21,POM,rawmex,POM,500AF,52000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983756.html
+2026-12-21,PA6,rawmex,PA6,B3WG6,20400.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",90吨,https://www.rawmex.cn/sell-11986314.html
+2026-12-21,PA6,rawmex,PA6,1013B,20000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984135.html
+2026-12-21,PA6,rawmex,PA6,1013B,20000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984134.html
+2026-12-21,PA6,rawmex,PA6,B3WG6,24500.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984132.html
+2026-12-21,PA6,rawmex,PA6,B3WG6,24500.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984131.html
+2026-12-21,PA6,rawmex,PA6,1013B,20000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984130.html
+2026-12-21,PA6,rawmex,PA6,YH800,13800.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984129.html
+2026-12-21,PA6,rawmex,PA6,YH800,13800.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984128.html
+2026-12-21,PA6,rawmex,PA6,B3WG6,24500.0,元/吨,上海,1000000吨,https://www.rawmex.cn/sell-11984127.html
+2026-12-21,PA6,rawmex,PA6,73G45L,25500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984126.html
+2026-12-21,PA6,rawmex,PA6,73G45L,25500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984125.html
+2026-12-21,PA6,rawmex,PA6,YH800,13800.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984124.html
+2026-12-21,PA6,rawmex,PA6,G15NC201,17500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984123.html
+2026-12-21,PA6,rawmex,PA6,G15NC201,17500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984122.html
+2026-12-21,PA6,rawmex,PA6,73G45L,25500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984121.html
+2026-12-21,PA6,rawmex,PA6,GF30 本色,18000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984120.html
+2026-12-21,PA6,rawmex,PA6,GF30 本色,18000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984119.html
+2026-12-21,PA6,rawmex,PA6,G15NC201,17500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984118.html
+2026-12-21,PA6,rawmex,PA6,GF30 本色,18000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984115.html
+2026-12-21,PA6,rawmex,PA6,1013B,20000.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",20吨,https://www.rawmex.cn/sell-11951531.html
+2026-12-21,PA66,rawmex,PA66,21SPC,21000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986425.html
+2026-12-21,PA66,rawmex,PA66,A3WG6,37000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11984117.html
+2026-12-21,PA66,rawmex,PA66,A3WG6,37000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11984116.html
+2026-12-21,PA66,rawmex,PA66,A3EG3,36000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984114.html
+2026-12-21,PA66,rawmex,PA66,A3EG3,36000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984113.html
+2026-12-21,PA66,rawmex,PA66,A3WG6,37000.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11984112.html
+2026-12-21,PA66,rawmex,PA66,101L NC010,26000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984111.html
+2026-12-21,PA66,rawmex,PA66,101L NC010,26000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984110.html
+2026-12-21,PA66,rawmex,PA66,A3EG3,36000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984109.html
+2026-12-21,PA66,rawmex,PA66,ST801,46000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984108.html
+2026-12-21,PA66,rawmex,PA66,ST801,46000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984107.html
+2026-12-21,PA66,rawmex,PA66,101L NC010,26000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984106.html
+2026-12-21,PA66,rawmex,PA66,A3EG6,37000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984105.html
+2026-12-21,PA66,rawmex,PA66,A3EG6,37000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984104.html
+2026-12-21,PA66,rawmex,PA66,ST801,46000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984103.html
+2026-12-21,PA66,rawmex,PA66,FR370,36000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984102.html
+2026-12-21,PA66,rawmex,PA66,FR370,36000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984101.html
+2026-12-21,PA66,rawmex,PA66,A3EG6,37000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984100.html
+2026-12-21,PA66,rawmex,PA66,101F,26000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984099.html
+2026-12-21,PA66,rawmex,PA66,101F,26000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11984098.html
+2026-12-21,PET,rawmex,PET,"浙江万凯 水瓶级 浙江万凯 优等品,GB/T 17931-2018",8580.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  嘉兴市",100吨,https://www.rawmex.cn/sell-11984754.html
+2026-12-21,PET,rawmex,PET,"三房巷 水瓶级 三房巷 优等品,GB/T 17931-2018",8480.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  无锡市",30吨,https://www.rawmex.cn/sell-11984753.html
+2026-12-21,PET,rawmex,PET,浙江万凯 水瓶级 浙江万凯,8560.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  嘉兴市",100吨,https://www.rawmex.cn/sell-11984474.html
+2026-12-21,PET,rawmex,PET,浙江万凯 水瓶级 浙江万凯,8550.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  嘉兴市",100吨,https://www.rawmex.cn/sell-11984473.html
+2026-12-21,PET,rawmex,PET,WK-881,8550.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983911.html
+2026-12-21,PET,rawmex,PET,WK-881,8550.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983910.html
+2026-12-21,PET,rawmex,PET,CZ-318,8380.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983909.html
+2026-12-21,PET,rawmex,PET,CZ-318,8380.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983908.html
+2026-12-21,PET,rawmex,PET,YS-W01,9200.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",22吨,https://www.rawmex.cn/sell-11951397.html
+2026-12-21,PET,rawmex,PET,YS-W01,9200.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",22吨,https://www.rawmex.cn/sell-11951393.html
+2026-12-21,PET,rawmex,PET,CR-8839,9150.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",23吨,https://www.rawmex.cn/sell-11951391.html
+2026-12-21,PET,rawmex,PET,CR-8839,9150.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",23吨,https://www.rawmex.cn/sell-11951388.html
+2026-12-21,PET,rawmex,PET,CR-8863,9100.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",22吨,https://www.rawmex.cn/sell-11951383.html
+2026-12-21,PET,rawmex,PET,CR-8863,9100.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",22吨,https://www.rawmex.cn/sell-11951382.html
+2026-12-21,PET,rawmex,PET,CR-8816,8900.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",15吨,https://www.rawmex.cn/sell-11951377.html
+2026-12-21,PET,rawmex,PET,CR-8816,8900.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",15吨,https://www.rawmex.cn/sell-11951376.html
+2026-12-21,PET,rawmex,PET,YS-W01,9200.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",22吨,https://www.rawmex.cn/sell-11951374.html
+2026-12-21,PET,rawmex,PET,CR-8839,9150.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",23吨,https://www.rawmex.cn/sell-11951369.html
+2026-12-21,PET,rawmex,PET,YS-W01,9200.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",22吨,https://www.rawmex.cn/sell-11951368.html
+2026-12-21,PET,rawmex,PET,CR-8863,9100.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",22吨,https://www.rawmex.cn/sell-11951364.html
+2026-12-21,HDPE,rawmex,HDPE,t60-800,12800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986436.html
+2026-12-21,HDPE,rawmex,HDPE,hd3355f,12800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986433.html
+2026-12-21,HDPE,rawmex,HDPE,HD1100J/HD1010J,11500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",150吨,https://www.rawmex.cn/sell-11986427.html
+2026-12-21,HDPE,rawmex,HDPE,62N07,10300.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986424.html
+2026-12-21,HDPE,rawmex,HDPE,CHNA-8380,14000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986339.html
+2026-12-21,HDPE,rawmex,HDPE,DMDA-8008H,11300.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",120吨,https://www.rawmex.cn/sell-11986331.html
+2026-12-21,HDPE,rawmex,HDPE,JV060U,13500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986319.html
+2026-12-21,HDPE,rawmex,HDPE,HHM5502,10900.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986307.html
+2026-12-21,HDPE,rawmex,HDPE,B53-35H-011,12800.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",80吨,https://www.rawmex.cn/sell-11986298.html
+2026-12-21,HDPE,rawmex,HDPE,62N07,11250.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983952.html
+2026-12-21,HDPE,rawmex,HDPE,62N07,11250.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983951.html
+2026-12-21,HDPE,rawmex,HDPE,BE0400,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983950.html
+2026-12-21,HDPE,rawmex,HDPE,BE0400,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983949.html
+2026-12-21,HDPE,rawmex,HDPE,HHM5502,12000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983948.html
+2026-12-21,HDPE,rawmex,HDPE,HHM5502,12000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983947.html
+2026-12-21,HDPE,rawmex,HDPE,牌号:5000S;用途级别:拉丝级,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983946.html
+2026-12-21,HDPE,rawmex,HDPE,牌号:5000S;用途级别:拉丝级,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983945.html
+2026-12-21,HDPE,rawmex,HDPE,FB1460,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983944.html
+2026-12-21,HDPE,rawmex,HDPE,FB1460,10500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983943.html
+2026-12-21,HDPE,rawmex,HDPE,规格：DMDA-8008,13500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983942.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 中泰,5070.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",100吨,https://www.rawmex.cn/sell-11971239.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 中泰,5070.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",100吨,https://www.rawmex.cn/sell-11971111.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 中泰,5070.0,元/吨,"江苏省
+  				                    				                    				                    				                  >    				                  常州市",100吨,https://www.rawmex.cn/sell-11970891.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 鲁泰,5040.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  济宁市",100吨,https://www.rawmex.cn/sell-11970416.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 鲁泰,5040.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  济宁市",100吨,https://www.rawmex.cn/sell-11970315.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 鲁泰,5040.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  济宁市",100吨,https://www.rawmex.cn/sell-11970187.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 鲁泰,5040.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  济宁市",100吨,https://www.rawmex.cn/sell-11970093.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 鲁泰,5040.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  济宁市",100吨,https://www.rawmex.cn/sell-11969970.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 信发,5020.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",100吨,https://www.rawmex.cn/sell-11969376.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 信发,5020.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",100吨,https://www.rawmex.cn/sell-11969284.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 信发,5020.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",100吨,https://www.rawmex.cn/sell-11969151.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 信发,5020.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",100吨,https://www.rawmex.cn/sell-11969072.html
+2026-12-21,PVC,rawmex,PVC,SG-5 优等品 信发,5020.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",100吨,https://www.rawmex.cn/sell-11968999.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951925.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951914.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951905.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951891.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951885.html
+2026-12-21,PVC,rawmex,PVC,SG5 优等品,5080.0,元/吨,"山东省
+  				                    				                    				                    				                  >    				                  聊城市",32吨,https://www.rawmex.cn/sell-11951698.html
+2026-12-21,LDPE,rawmex,LDPE,19N430,14000.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986392.html
+2026-12-21,LDPE,rawmex,LDPE,涂覆料1C7A,15500.0,元/吨,"上海
+  				                    				                    				                    				                  >    				                  上海市",100吨,https://www.rawmex.cn/sell-11986384.html
+2026-12-21,LDPE,rawmex,LDPE,Q281,13500.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",100吨,https://www.rawmex.cn/sell-11986376.html
+2026-12-21,LDPE,rawmex,LDPE,涂覆料1C7A,16500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983931.html
+2026-12-21,LDPE,rawmex,LDPE,涂覆料1C7A,16500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983930.html
+2026-12-21,LDPE,rawmex,LDPE,2426H,10850.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983929.html
+2026-12-21,LDPE,rawmex,LDPE,2426H,10850.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983928.html
+2026-12-21,LDPE,rawmex,LDPE,19N430,13500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983927.html
+2026-12-21,LDPE,rawmex,LDPE,19N430,13500.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983926.html
+2026-12-21,LDPE,rawmex,LDPE,Q281,11500.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983925.html
+2026-12-21,LDPE,rawmex,LDPE,Q281,11500.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983924.html
+2026-12-21,LDPE,rawmex,LDPE,MG70 核酸试管料,13500.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983923.html
+2026-12-21,LDPE,rawmex,LDPE,MG70 核酸试管料,13500.0,元/吨,浙江省,10000000吨,https://www.rawmex.cn/sell-11983922.html
+2026-12-21,LDPE,rawmex,LDPE,LF5600,13500.0,元/吨,江苏省,10000000吨,https://www.rawmex.cn/sell-11983921.html
+2026-12-21,LDPE,rawmex,LDPE,LF5600,13500.0,元/吨,江苏省,10000000吨,https://www.rawmex.cn/sell-11983920.html
+2026-12-21,LDPE,rawmex,LDPE,N210,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983919.html
+2026-12-21,LDPE,rawmex,LDPE,N210,13000.0,元/吨,上海,10000000吨,https://www.rawmex.cn/sell-11983918.html
+2026-12-21,LDPE,rawmex,LDPE,Q281,12000.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",16吨,https://www.rawmex.cn/sell-11975655.html
+2026-12-21,LDPE,rawmex,LDPE,2426H,11800.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",18吨,https://www.rawmex.cn/sell-11951570.html
+2026-12-21,LDPE,rawmex,LDPE,2426H,11800.0,元/吨,"浙江省
+  				                    				                    				                    				                  >    				                  宁波市",18吨,https://www.rawmex.cn/sell-11951559.html
